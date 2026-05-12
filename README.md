@@ -1,1 +1,1 @@
-# hand-to-language
+# hand-to-signs
